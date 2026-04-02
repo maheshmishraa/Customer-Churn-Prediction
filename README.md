@@ -57,13 +57,6 @@ Precision	False positive control
 Recall	Churn detection ability
 F1-Score	Balance between precision & recall
 
-📈 Results & Performance
-
-(Update exact numbers if needed from notebook)
-
-Best Model: Random Forest / Logistic Regression
-Accuracy: ~80%
-Recall (Churn Class): Improved vs baseline
 Key Tradeoff: Balanced precision-recall to avoid missing churners
 🔍 Key Business Insights
 📌 Contract Type is the strongest churn driver
